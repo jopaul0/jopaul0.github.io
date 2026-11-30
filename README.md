@@ -309,5 +309,5 @@ Além dos projetos de API, desenvolvi projetos profissionais, de disciplinas e p
 | [Blog Generator for WP](https://github.com/jopaul0/blog-generator-wp-plugin) | Profissional | Plugin WordPress que gera artigos otimizados para SEO com a API do Google Gemini. |
 | [OnTrigger](https://jopaulo.yech.com.br/projetos/ontrigger) | Profissional (OnVale) | Aplicação desktop que monitora planilhas do Google e envia mensagens automáticas no WhatsApp. |
 | [Aerocode](https://github.com/jopaul0/AV2) | Acadêmico (FATEC) | Gestão da produção de aeronaves, com CLI em TypeScript e SPA em React com controle de acesso por perfil. |
-| [Portal Lux](https://jopaulo.yech.com.br/projetos/portal-lux) | Acadêmico (FATEC) | Plataforma de blogs com contas, posts, comentários e curtidas. |
+| Portal Lux | Acadêmico (FATEC) | Plataforma de blogs com contas, posts, comentários e curtidas. |
 | [CantinaOnline+](https://github.com/jopaul0/cantinaonline-tcc) | TCC do técnico | Pedidos online para a cantina da escola. |
